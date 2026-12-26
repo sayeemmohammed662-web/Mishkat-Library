@@ -1,0 +1,18 @@
+name: update
+on: push
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fix
+        run: |
+          cp -r mishkat-library/. .
+          rm -rf mishkat-library .github
+          git config user.name "update"
+          git config user.email "update@example.com"
+          git add -A
+          git commit -m "fix"
+          git push

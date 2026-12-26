@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>মেশকাত শরীফ | مشكاة المصابيح — হাদিস লাইব্রেরি</title>
+<meta name="description" content="মেশকাতুল মাসাবীহ — আরবি মূল ও বাংলা অনুবাদসহ হাদিস লাইব্রেরি। অধ্যায় অনুযায়ী পড়ুন, খুঁজুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600;700;800&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3e8;--card:#fffdf6;--ink:#1d2b22;--muted:#6b7a6e;--green:#0b5d3b;--green2:#083f28;--gold:#c9a227;--line:#e5dcc3;--chip:#eef5ee;--ar:30px;--bn:19px}
+body.dark{--bg:#0d1712;--card:#14231a;--ink:#eef3ec;--muted:#a7b8aa;--green:#1f9d63;--green2:#0a2e1e;--gold:#d9b64a;--line:#274233;--chip:#1a2f22}
+body.sepia{--bg:#efe3cb;--card:#fbf3df;--ink:#3a2c18;--muted:#7d6a4a;--line:#ddc99f;--chip:#f3e8cd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Bengali",sans-serif;transition:.3s}
+header{background:linear-gradient(160deg,var(--green2),var(--green) 65%,#12714a);color:#fff;text-align:center;padding:44px 16px 34px;position:relative;overflow:hidden}
+header:before{content:"۞";position:absolute;font-size:340px;opacity:.07;left:50%;top:50%;transform:translate(-50%,-50%);font-family:Amiri,serif}
+header h1{font-family:Amiri,serif;font-size:clamp(38px,8vw,64px);margin:0;line-height:1.3;position:relative}
+header h2{margin:4px 0;font-size:clamp(24px,5vw,36px);font-weight:800;position:relative}
+header p{margin:6px auto 0;opacity:.92;max-width:640px;position:relative}
+.gold{color:#f3d67b}
+.toolbar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:2px solid var(--gold);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.toolbar input[type=search]{flex:1 1 240px;max-width:480px;padding:12px 16px;border:1.5px solid var(--line);border-radius:999px;font-size:17px;background:var(--bg);color:var(--ink);font-family:inherit}
+button,select{font-family:inherit;font-size:15px;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer;font-weight:600}
+button.on{background:var(--green);color:#fff;border-color:var(--green)}
+main{max-width:1080px;margin:0 auto;padding:20px 14px 70px}
+h3.sec{font-size:24px;border-right:6px solid var(--gold);padding-right:12px;margin:28px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;transition:.2s;text-align:right}
+.chapter:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 24px rgba(0,0,0,.10)}
+.chapter .ar{font-family:Amiri,serif;font-size:25px;color:var(--green);line-height:1.5}
+.chapter .bn{font-weight:700;font-size:17px;text-align:left}
+.chapter .cnt{color:var(--muted);font-size:14px;text-align:left}
+.num{display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700}
+.hadith{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+.hadith .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.tag{background:var(--chip);border:1px solid var(--line);padding:3px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.ar-text{font-family:Amiri,serif;font-size:var(--ar);line-height:2.05;text-align:justify;direction:rtl}
+.bn-text{font-family:"Noto Serif Bengali",serif;font-size:var(--bn);line-height:1.95;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.narrator{color:var(--muted);font-size:15px;margin-top:8px}
+.actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.actions button{padding:7px 14px;font-size:14px}
+.empty{text-align:center;color:var(--muted);padding:40px;font-size:18px}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px;position:relative}
+.stats span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 16px;border-radius:999px;font-weight:700}
+footer{background:var(--green2);color:#dfeee2;text-align:center;padding:28px 16px;line-height:1.9}
+#topBtn{position:fixed;bottom:20px;left:20px;width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;border:none;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:30}
+@media(max-width:560px){.hadith{padding:16px}.ar-text{line-height:1.95}}
+</style>
+</head>
+<body>
+<header>
+  <h1>مشكاة المصابيح</h1>
+  <h2>মেশকাত শরীফ <span class="gold">— হাদিস লাইব্রেরি</span></h2>
+  <p>খতীব আত-তিবরীযী (রহ.)-এর সংকলিত বিখ্যাত হাদিস গ্রন্থ। আরবি মূল ও বাংলা অনুবাদসহ অধ্যায় অনুযায়ী পড়ুন ও খুঁজুন।</p>
+  <div class="stats"><span id="statCh"></span><span id="statHd"></span><span>আরবি + বাংলা</span></div>
+</header>
+
+<div class="toolbar">
+  <input type="search" id="q" placeholder="🔍 হাদিস খুঁজুন — বাংলা বা আরবি লিখুন…">
+  <button data-lang="both" class="on">আরবি+বাংলা</button>
+  <button data-lang="ar">শুধু আরবি</button>
+  <button data-lang="bn">শুধু বাংলা</button>
+  <select id="theme" title="থিম">
+    <option value="">☀️ হালকা থিম</option><option value="dark">🌙 ডার্ক থিম</option><option value="sepia">📜 সেপিয়া থিম</option>
+  </select>
+  <button id="fontMinus" title="লেখা ছোট">অ−</button>
+  <button id="fontPlus" title="লেখা বড়">অ+</button>
+  <button id="bmBtn">⭐ বুকমার্ক</button>
+</div>
+
+<main>
+  <h3 class="sec">📚 অধ্যায়সমূহ (كتب المشكاة)</h3>
+  <div class="grid" id="chapters"></div>
+
+  <h3 class="sec" id="listTitle">📖 হাদিসসমূহ</h3>
+  <div id="list"></div>
+  <div class="empty" id="empty" style="display:none">কোনো হাদিস পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</div>
+</main>
+
+<footer>
+  <div style="font-family:Amiri,serif;font-size:24px">بَلِّغُوا عَنِّي وَلَوْ آيَةً</div>
+  <div>“আমার পক্ষ থেকে পৌঁছে দাও, যদিও একটি আয়াত হয়।” — সহীহ বুখারী</div>
+  <div style="opacity:.8;font-size:14px">মেশকাত শরীফ হাদিস লাইব্রেরি • আরবি মূল ও বাংলা অনুবাদ • ভুল দেখলে যাচাই করে জানাবেন</div>
+</footer>
+<button id="topBtn" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+const CHAPTERS=[
+["كتاب الإيمان","ঈমানের অধ্যায়"],["كتاب العلم","ইলমের অধ্যায়"],["كتاب الطهارة","পবিত্রতার অধ্যায়"],
+["كتاب الصلاة","নামাজের অধ্যায়"],["كتاب الجنائز","জানাযার অধ্যায়"],["كتاب الزكاة","যাকাতের অধ্যায়"],
+["كتاب الصوم","রোজার অধ্যায়"],["فضائل القرآن","কুরআনের ফযীলত"],["كتاب الدعوات","দোয়ার অধ্যায়"],
+["كتاب المناسك","হজের অধ্যায়"],["كتاب البيوع","ক্রয়-বিক্রয়ের অধ্যায়"],["كتاب الفرائض والوصايا","ফারায়েয ও ওসিয়ত"],
+["كتاب النكاح","বিবাহের অধ্যায়"],["كتاب العتق","দাসমুক্তির অধ্যায়"],["كتاب القصاص","কিসাসের অধ্যায়"],
+["كتاب الحدود","হুদূদের অধ্যায়"],["كتاب الإمارة والقضاء","শাসন ও বিচার"],["كتاب الجهاد","জিহাদের অধ্যায়"],
+["كتاب الصيد والذبائح","শিকার ও জবাই"],["كتاب الأطعمة","খাবারের অধ্যায়"],["كتاب اللباس","পোশাকের অধ্যায়"],
+["كتاب الطب والرقى","চিকিৎসা ও ঝাড়ফুঁক"],["كتاب الرؤيا","স্বপ্নের অধ্যায়"],["كتاب الآداب","আদবের অধ্যায়"],
+["كتاب الرقاق","কোমল হৃদয়ের অধ্যায়"],["كتاب الفتن","ফিতনার অধ্যায়"],["أحوال القيامة وبدء الخلق","কিয়ামত ও সৃষ্টির সূচনা"],
+["فضائل سيد المرسلين","সাইয়্যিদুল মুরসালীনের ফযীলত"],["كتاب المناقب","মানাকিবের অধ্যায়"]];
+
+// ch = অধ্যায় নম্বর (1 থেকে), n = মেশকাত নম্বর (জানা থাকলে), ar, bn, narrator, source
+const HADITHS=[
+{ch:1,n:1,ar:"إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",bn:"সমস্ত কাজ নিয়তের উপর নির্ভরশীল। আর প্রত্যেক মানুষের জন্য তাই রয়েছে, যা সে নিয়ত করেছে।",by:"উমর ইবনুল খাত্তাব (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:1,n:2,ar:"بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",bn:"ইসলামের ভিত্তি পাঁচটি জিনিসের উপর: সাক্ষ্য দেওয়া যে আল্লাহ ছাড়া কোনো ইলাহ নেই ও মুহাম্মদ (সা.) আল্লাহর রাসূল, নামাজ কায়েম করা, যাকাত দেওয়া, হজ করা ও রমজানের রোজা রাখা।",by:"আবদুল্লাহ ইবনে উমর (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:1,ar:"الإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، فَأَفْضَلُهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ، وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",bn:"ঈমানের সত্তরের অধিক শাখা রয়েছে। সর্বোত্তম হলো ‘লা ইলাহা ইল্লাল্লাহ’ বলা, সর্বনিম্ন হলো রাস্তা থেকে কষ্টদায়ক জিনিস সরিয়ে দেওয়া। আর লজ্জা ঈমানের একটি শাখা।",by:"আবু হুরায়রা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:1,ar:"لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",bn:"তোমাদের কেউ (পূর্ণ) মুমিন হতে পারবে না, যতক্ষণ না সে তার ভাইয়ের জন্য তাই পছন্দ করে যা নিজের জন্য পছন্দ করে।",by:"আনাস ইবনে মালিক (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:2,ar:"مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",bn:"যে ব্যক্তি ইলম অন্বেষণে কোনো পথে চলে, আল্লাহ তার জন্য জান্নাতের পথ সহজ করে দেন।",by:"আবু হুরায়রা (রা.)",src:"মুসলিম"},
+{ch:2,ar:"طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",bn:"ইলম অন্বেষণ করা প্রত্যেক মুসলিমের উপর ফরজ।",by:"আনাস ইবনে মালিক (রা.)",src:"ইবনে মাজাহ"},
+{ch:2,ar:"بَلِّغُوا عَنِّي وَلَوْ آيَةً",bn:"আমার পক্ষ থেকে পৌঁছে দাও, যদিও একটি আয়াত হয়।",by:"আবদুল্লাহ ইবনে আমর (রা.)",src:"বুখারী"},
+{ch:2,ar:"خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",bn:"তোমাদের মধ্যে সর্বোত্তম সেই ব্যক্তি, যে কুরআন শেখে ও শেখায়।",by:"উসমান ইবনে আফফান (রা.)",src:"বুখারী"},
+{ch:3,ar:"الطُّهُورُ شَطْرُ الإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلأُ الْمِيزَانَ",bn:"পবিত্রতা ঈমানের অর্ধেক। আর ‘আলহামদুলিল্লাহ’ মীযান (পাল্লা) পূর্ণ করে দেয়।",by:"আবু মালিক আল-আশআরী (রা.)",src:"মুসলিম"},
+{ch:3,ar:"لاَ تُقْبَلُ صَلاَةٌ بِغَيْرِ طُهُورٍ، وَلاَ صَدَقَةٌ مِنْ غُلُولٍ",bn:"পবিত্রতা ছাড়া নামাজ কবুল হয় না এবং আত্মসাৎ করা সম্পদ থেকে সদকা কবুল হয় না।",by:"আবদুল্লাহ ইবনে উমর (রা.)",src:"মুসলিম"},
+{ch:4,ar:"الصَّلَوَاتُ الْخَمْسُ، وَالْجُمُعَةُ إِلَى الْجُمُعَةِ، كَفَّارَاتٌ لِمَا بَيْنَهُنَّ مَا لَمْ تُغْشَ الْكَبَائِرُ",bn:"পাঁচ ওয়াক্ত নামাজ এবং এক জুমা থেকে আরেক জুমা — এর মধ্যবর্তী গুনাহের কাফফারা, যতক্ষণ কবীরা গুনাহ থেকে বেঁচে থাকা হয়।",by:"আবু হুরায়রা (রা.)",src:"মুসলিম"},
+{ch:4,ar:"أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ",bn:"বান্দা তার রবের সবচেয়ে নিকটবর্তী হয় সিজদার অবস্থায়। সুতরাং তোমরা বেশি বেশি দোয়া করো।",by:"আবু হুরায়রা (রা.)",src:"মুসলিম"},
+{ch:4,ar:"إِنَّ أَوَّلَ مَا يُحَاسَبُ بِهِ الْعَبْدُ يَوْمَ الْقِيَامَةِ مِنْ عَمَلِهِ صَلاَتُهُ",bn:"কিয়ামতের দিন বান্দার আমলের মধ্যে সর্বপ্রথম নামাজের হিসাব নেওয়া হবে।",by:"আবু হুরায়রা (রা.)",src:"তিরমিযী, আবু দাউদ"},
+{ch:5,ar:"أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ: الْمَوْتِ",bn:"তোমরা স্বাদ-বিনাশকারী মৃত্যুকে বেশি বেশি স্মরণ করো।",by:"আবু হুরায়রা (রা.)",src:"তিরমিযী, নাসাঈ"},
+{ch:6,ar:"مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",bn:"সদকা সম্পদ কমায় না।",by:"আবু হুরায়রা (রা.)",src:"মুসলিম"},
+{ch:6,ar:"اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",bn:"তোমরা জাহান্নাম থেকে বাঁচো, যদিও অর্ধেক খেজুর (সদকা) দিয়ে হয়।",by:"আদী ইবনে হাতিম (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:7,ar:"مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",bn:"যে ব্যক্তি ঈমান ও সওয়াবের আশায় রমজানের রোজা রাখে, তার পূর্বের গুনাহ মাফ করে দেওয়া হয়।",by:"আবু হুরায়রা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:7,ar:"قَالَ اللَّهُ: كُلُّ عَمَلِ ابْنِ آدَمَ لَهُ إِلاَّ الصِّيَامَ، فَإِنَّهُ لِي وَأَنَا أَجْزِي بِهِ",bn:"আল্লাহ বলেন: আদম সন্তানের প্রতিটি আমল তার নিজের জন্য, রোজা ছাড়া। কেননা রোজা আমার জন্য, আর আমিই এর প্রতিদান দেব।",by:"আবু হুরায়রা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:8,ar:"اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لأَصْحَابِهِ",bn:"তোমরা কুরআন পড়ো। কেননা কিয়ামতের দিন তা তার সঙ্গীদের জন্য সুপারিশকারী হয়ে আসবে।",by:"আবু উমামা (রা.)",src:"মুসলিম"},
+{ch:8,ar:"مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا",bn:"যে ব্যক্তি আল্লাহর কিতাবের একটি হরফ পড়ে, তার জন্য একটি নেকী রয়েছে, আর প্রতিটি নেকী দশ গুণ।",by:"আবদুল্লাহ ইবনে মাসউদ (রা.)",src:"তিরমিযী"},
+{ch:9,ar:"الدُّعَاءُ هُوَ الْعِبَادَةُ",bn:"দোয়াই হলো ইবাদত।",by:"নু'মান ইবনে বাশীর (রা.)",src:"তিরমিযী, আবু দাউদ"},
+{ch:9,ar:"لَيْسَ شَيْءٌ أَكْرَمَ عَلَى اللَّهِ مِنَ الدُّعَاءِ",bn:"আল্লাহর কাছে দোয়ার চেয়ে সম্মানিত আর কিছু নেই।",by:"আবু হুরায়রা (রা.)",src:"তিরমিযী"},
+{ch:10,ar:"الْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ",bn:"মকবুল হজের প্রতিদান জান্নাত ছাড়া আর কিছু নয়।",by:"আবু হুরায়রা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:11,ar:"التَّاجِرُ الصَّدُوقُ الأَمِينُ مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ",bn:"সত্যবাদী ও আমানতদার ব্যবসায়ী (কিয়ামতের দিন) নবী, সিদ্দীক ও শহীদদের সঙ্গে থাকবে।",by:"আবু সাঈদ আল-খুদরী (রা.)",src:"তিরমিযী"},
+{ch:13,ar:"يَا مَعْشَرَ الشَّبَابِ، مَنِ اسْتَطَاعَ مِنْكُمُ الْبَاءَةَ فَلْيَتَزَوَّجْ",bn:"হে যুবক সম্প্রদায়! তোমাদের মধ্যে যে বিবাহের সামর্থ্য রাখে, সে যেন বিবাহ করে।",by:"আবদুল্লাহ ইবনে মাসউদ (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:18,ar:"مَنْ غَدَا إِلَى الْمَسْجِدِ أَوْ رَاحَ، أَعَدَّ اللَّهُ لَهُ فِي الْجَنَّةِ نُزُلاً كُلَّمَا غَدَا أَوْ رَاحَ",bn:"যে ব্যক্তি সকালে বা সন্ধ্যায় মসজিদে যায়, আল্লাহ জান্নাতে তার জন্য আতিথেয়তার ব্যবস্থা করেন, যতবার সে যায়।",by:"আবু হুরায়রা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:20,ar:"يَا غُلاَمُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",bn:"হে বালক! আল্লাহর নাম নাও, ডান হাতে খাও এবং তোমার সামনে থেকে খাও।",by:"উমর ইবনে আবী সালামা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:24,ar:"الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",bn:"প্রকৃত মুসলিম সেই, যার জিহ্বা ও হাত থেকে অন্য মুসলিমরা নিরাপদ থাকে।",by:"আবদুল্লাহ ইবনে আমর (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:24,ar:"مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",bn:"যে আল্লাহ ও শেষ দিনের প্রতি ঈমান রাখে, সে যেন ভালো কথা বলে অথবা চুপ থাকে।",by:"আবু হুরায়রা (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:24,ar:"الْحَيَاءُ لاَ يَأْتِي إِلاَّ بِخَيْرٍ",bn:"লজ্জা কল্যাণ ছাড়া আর কিছুই আনে না।",by:"ইমরান ইবনে হুসাইন (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:24,ar:"إِنَّمَا بُعِثْتُ لأُتَمِّمَ مَكَارِمَ الأَخْلاَقِ",bn:"আমি উত্তম চরিত্রের পূর্ণতা দানের জন্যই প্রেরিত হয়েছি।",by:"আবু হুরায়রা (রা.)",src:"বায়হাকী"},
+{ch:25,ar:"كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",bn:"দুনিয়াতে এমনভাবে থাকো যেন তুমি একজন অপরিচিত অথবা পথিক।",by:"আবদুল্লাহ ইবনে উমর (রা.)",src:"বুখারী"},
+{ch:25,ar:"ازْهَدْ فِي الدُّنْيَا يُحِبَّكَ اللَّهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ يُحِبَّكَ النَّاسُ",bn:"দুনিয়ার প্রতি নির্মোহ হও, আল্লাহ তোমাকে ভালোবাসবেন। মানুষের কাছে যা আছে তার প্রতি নির্মোহ হও, মানুষ তোমাকে ভালোবাসবে।",by:"সাহল ইবনে সা'দ (রা.)",src:"ইবনে মাজাহ"},
+{ch:28,ar:"أَنَا سَيِّدُ وَلَدِ آدَمَ يَوْمَ الْقِيَامَةِ، وَأَوَّلُ مَنْ يَنْشَقُّ عَنْهُ الْقَبْرُ",bn:"আমি কিয়ামতের দিন আদম সন্তানদের সর্দার হব এবং সর্বপ্রথম আমার কবর বিদীর্ণ হবে।",by:"আবু হুরায়রা (রা.)",src:"মুসলিম"},
+{ch:29,ar:"خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ",bn:"সর্বোত্তম মানুষ আমার যুগের মানুষ, তারপর তাদের পরের যুগের, তারপর তাদের পরের যুগের।",by:"আবদুল্লাহ ইবনে মাসউদ (রা.)",src:"বুখারী ও মুসলিম"},
+{ch:24,ar:"الدِّينُ النَّصِيحَةُ",bn:"দ্বীন হলো কল্যাণকামিতা (নসীহত)।",by:"তামীম আদ-দারী (রা.)",src:"মুসলিম"},
+{ch:1,ar:"مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ",bn:"যে ব্যক্তি ‘লা ইলাহা ইল্লাল্লাহ’ বলে, সে জান্নাতে প্রবেশ করবে।",by:"আবু যার (রা.)",src:"বুখারী ও মুসলিম"},
+];
+
+let curCh=0, lang="both", showBm=false;
+let bookmarks=JSON.parse(localStorage.getItem("mishkat-bm")||"[]");
+const $=s=>document.querySelector(s);
+
+function counts(){const c={};HADITHS.forEach(h=>c[h.ch]=(c[h.ch]||0)+1);return c}
+function renderChapters(){
+  const c=counts();
+  $("#statCh").textContent="অধ্যায়: "+CHAPTERS.length+"টি";
+  $("#statHd").textContent="হাদিস: "+HADITHS.length+"টি (আরও যোগ হচ্ছে)";
+  $("#chapters").innerHTML =
+   `<div class="chapter" onclick="setCh(0)"><div class="ar">جميع الأحاديث</div><div class="bn"><span class="num">সব</span> সব হাদিস</div><div class="cnt">${HADITHS.length}টি হাদিস</div></div>`+
+   CHAPTERS.map((ch,i)=>`<div class="chapter" onclick="setCh(${i+1})"><div class="ar">${ch[0]}</div><div class="bn"><span class="num">${i+1}</span> ${ch[1]}</div><div class="cnt">${c[i+1]?c[i+1]+"টি হাদিস আছে":"শীঘ্রই আসছে"}</div></div>`).join("");
+}
+function setCh(n){curCh=n;showBm=false;$("#bmBtn").classList.remove("on");
+  $("#listTitle").textContent = n? "📖 "+CHAPTERS[n-1][1]+" — "+CHAPTERS[n-1][0] : "📖 সব হাদিস";
+  render(); document.getElementById("listTitle").scrollIntoView({behavior:"smooth"});}
+function norm(s){return (s||"").replace(/[\u064B-\u0652ٰ]/g,"").toLowerCase()}
+function render(){
+  const q=norm($("#q").value.trim());
+  let items=HADITHS.map((h,i)=>({...h,idx:i})).filter(h=>{
+    if(showBm && !bookmarks.includes(h.idx)) return false;
+    if(curCh && h.ch!==curCh) return false;
+    if(q && !(norm(h.ar).includes(q)||norm(h.bn).includes(q)||norm(h.by).includes(q)||norm(CHAPTERS[h.ch-1][1]).includes(q))) return false;
+    return true;
+  });
+  $("#empty").style.display=items.length?"none":"block";
+  $("#list").innerHTML=items.map(h=>`
+   <article class="hadith">
+     <div class="meta"><span class="tag">${CHAPTERS[h.ch-1][1]}</span>${h.n?`<span class="tag">মেশকাত নং: ${h.n}</span>`:""}<span class="tag">📚 ${h.src}</span></div>
+     ${lang!=="bn"?`<div class="ar-text">${h.ar}</div>`:""}
+     ${lang!=="ar"?`<div class="bn-text">${h.bn}</div>`:""}
+     <div class="narrator">বর্ণনাকারী: ${h.by} &nbsp;•&nbsp; সূত্র: ${h.src}</div>
+     <div class="actions">
+       <button onclick="copyH(${h.idx},this)">📋 কপি করুন</button>
+       <button onclick="shareH(${h.idx})">↗ শেয়ার করুন</button>
+       <button onclick="toggleBm(${h.idx})">${bookmarks.includes(h.idx)?"⭐ বুকমার্ক করা":"☆ বুকমার্ক"}</button>
+     </div>
+   </article>`).join("");
+}
+function copyH(i,btn){const h=HADITHS[i];
+  navigator.clipboard.writeText(h.ar+"\n\n"+h.bn+"\n— "+h.by+" ("+h.src+")").then(()=>{btn.textContent="✅ কপি হয়েছে";setTimeout(()=>btn.textContent="📋 কপি করুন",1500)});}
+function shareH(i){const h=HADITHS[i];const t=h.ar+"\n\n"+h.bn+"\n— "+h.by+" ("+h.src+")";
+  if(navigator.share)navigator.share({title:"মেশকাত শরীফ",text:t});else{navigator.clipboard.writeText(t);alert("কপি হয়েছে, যেখানে খুশি পেস্ট করে শেয়ার করুন।");}}
+function toggleBm(i){bookmarks=bookmarks.includes(i)?bookmarks.filter(x=>x!==i):[...bookmarks,i];
+  localStorage.setItem("mishkat-bm",JSON.stringify(bookmarks));render();}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("[data-lang]").forEach(x=>x.classList.remove("on"));b.classList.add("on");lang=b.dataset.lang;render();});
+$("#q").addEventListener("input",render);
+$("#theme").onchange=e=>{document.body.className=e.target.value;localStorage.setItem("mishkat-theme",e.target.value)};
+let fs=0;
+$("#fontPlus").onclick=()=>{fs=Math.min(fs+2,10);applyFs()};
+$("#fontMinus").onclick=()=>{fs=Math.max(fs-2,-6);applyFs()};
+function applyFs(){document.documentElement.style.setProperty("--ar",(30+fs)+"px");document.documentElement.style.setProperty("--bn",(19+fs*0.7)+"px");}
+$("#bmBtn").onclick=e=>{showBm=!showBm;e.target.classList.toggle("on",showBm);
+  $("#listTitle").textContent=showBm?"⭐ আমার বুকমার্ক":"📖 সব হাদিস";render();};
+const savedTheme=localStorage.getItem("mishkat-theme");if(savedTheme){document.body.className=savedTheme;$("#theme").value=savedTheme;}
+renderChapters();render();
+</script>
+</body>
+</html>
